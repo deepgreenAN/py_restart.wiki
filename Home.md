@@ -8,7 +8,7 @@
     なし    
 - return コンテキストマネージャ―
 
-#### py_restart.enable_counter(file_path, use_tempfile=True,each_save=True,save_span=1)
+#### py_restart.enable_counter(file_path, use_tempfile=True,each_save=False,save_span=1)
 `CounterClosier`オブジェクトを返す．`CounterClosier`をwith文で展開すし，返り値でfor文のイテレーターをラップすることで，エラーによる終了時に進捗状況(一時ファイル・保存ファイル)を保存する.
 with文に展開しなくても，`each_save`をTrueにすることで，指定したイテレーション回数ごとに保存することもできる．
 - args
